@@ -1,0 +1,3 @@
+.ssh/
+.local/
+__pycache__/
